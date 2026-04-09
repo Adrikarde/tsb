@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "tsb",
+	"version": "${version}",
+	"name": "Tensura Saints Bridge",
+	"description": "Verknüpft Tensura: Reincarnated mit Saint's Dragons – Drachen erhalten EP-Werte und Tensura-Skills.",
+	"authors": [
+		"Adrikarde"
+	],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.adrikarde.tsb.TensuraSaintBridge"
+		],
+		"client": [
+			"com.adrikarde.tsb.TensuraSaintBridgeClient"
+		],
+		"fabric-datagen": [
+			"com.adrikarde.tsb.TensuraSaintBridgeDataGenerator"
+		]
+	},
+	"mixins": [
+		"tsb.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.6",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*",
+		"tensura": "*",
+		"saintsdragon": "*"
+	}
+}
